@@ -32,4 +32,5 @@ Open FACEIT → Profile → **Change Font**.
   <img src="https://greasyfork.s3.us-east-2.amazonaws.com/6y0ng92ef8kprpq2i21laav0q5go" width="25%">
 </p>
 
-**Created by: frz** [frz](https://github.com/frz13)
+**Created by: [frz](https://github.com/frz13)**
+
